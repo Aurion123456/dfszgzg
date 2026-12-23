@@ -1,7 +1,6 @@
+
 {
   "name": "aurion123",
-  "compatibility_date": "2026-12-23",
-  "assets": {
-    "directory": "."
-  }
+  "main": "index.js",
+  "compatibility_date": "2026-12-23"
 }
